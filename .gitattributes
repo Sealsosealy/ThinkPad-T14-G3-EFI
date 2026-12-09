@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.aml binary
+*.efi binary
+*.bin binary
